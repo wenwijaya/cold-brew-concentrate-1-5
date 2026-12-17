@@ -11,10 +11,9 @@ with no squeezing of the grounds (the bitterness guard), and a clear
 import os
 
 RECIPE = (
-    "100g coarse coffee (sea-salt grind) + 500g cold filtered water "
-    "(1:5) in jar; stir 10s, cover, steep 16h room temp. "
-    "Paper-filter, never squeeze grounds (bitter). "
-    "Serve 1 part : 2 parts water/ice."
+    "100g coarse coffee (sea-salt grind)+500g cold filtered water (1:5) "
+    "in jar; stir 10s, cover, steep 16h. Paper-filter, never squeeze "
+    "grounds (bitter). Serve 1:2 with water/ice."
 )
 
 
